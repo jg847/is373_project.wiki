@@ -7,9 +7,9 @@
 * Ensure Node.js and Git are installed.
 * Verify installations with `node -v` and `git --version`.
 ### Hexo Installation:
-* Install Hexo CLI globally: npm install -g hexo-cli.
-* Create a new Hexo project: hexo init blog.
-* Navigate to the project folder and install dependencies: npm install.
+* Install Hexo CLI globally: `npm install -g hexo-cli`.
+* Create a new Hexo project: `hexo init blog`.
+* Navigate to the project folder and install dependencies: `npm install`.
 # Project Structure
 ### Directory Overview:
 - `source`: Contains your content (posts, pages).
