@@ -1,1 +1,128 @@
-Welcome to the is373_project wiki!
+#  Introduction to Hexo
+### Overview:
+* Hexo is a fast, simple, and powerful blog framework.
+* It uses Markdown for writing posts and has a rich plugin ecosystem.
+#  Installation
+### Prerequisites:
+* Ensure Node.js and Git are installed.
+* Verify installations with `node -v` and `git --version`.
+### Hexo Installation:
+* Install Hexo CLI globally: npm install -g hexo-cli.
+* Create a new Hexo project: hexo init blog.
+* Navigate to the project folder and install dependencies: npm install.
+# Project Structure
+### Directory Overview:
+- `source`: Contains your content (posts, pages).
+- `themes`: Contains themes for your site.
+- `scaffolds`: Templates for new posts and pages.
+- `public`: Generated static files.
+- `_config.yml`: Main configuration file.
+# Creating Posts and Pages
+### Creating a Post:
+* Command: `hexo new post "My First Post"`.
+* Edit the Markdown file in `source/_posts`.
+### Creating a Page:
+* Command: `hexo new page "About"`.
+* Edit the Markdown file in `source/about/index.md`.
+# Writing Content
+### Markdown Basics:
+* Use Markdown syntax for formatting.
+* Include front-matter (YAML) at the top of files for metadata.
+### Embedding Media:
+* Embed images, videos, and other media using Markdown.
+# Themes
+### Installing Themes:
+* Download a theme and extract it to the `themes` directory.
+* Update `_config.yml` to use the new theme.
+### Customizing Themes:
+Modify theme files in `themes/<theme-name>`.
+Customize CSS, layouts, and partials.
+# Plugins
+### Installing Plugins:
+* Find plugins on the Hexo website or npm.
+* Install via npm: `npm install <plugin-name> --save`.
+* Configure plugins in `_config.yml`.
+### Popular Plugins:
+* SEO, sitemap, RSS feed, and more.
+# Deployment
+### Deploying to GitHub Pages:
+* Install the deployer: `npm install hexo-deployer-git --save`.
+* Configure deployment settings in `_config.yml`.
+* Deploy with: `hexo deploy`.
+### Other Deployment Options:
+* Deploy to other platforms like Netlify, Vercel, etc.
+# Advanced Configuration
+### Custom Configurations:
+* Modify `_config.yml` for advanced settings.
+* Configure URL structure, pagination, and more.
+### Environment Variables:
+* Use environment variables for sensitive data.
+# Troubleshooting and Tips
+### Common Issues:
+* Fix common errors like missing dependencies or incorrect paths.
+### Performance Tips:
+* Optimize images, use caching, and minimize CSS/JS.
+# Customizing the Hexo Configuration
+### Global Configuration:
+* `_config.yml` is the main configuration file where you can set global settings like site title, URL, author, language, and more.
+* Example settings: 
+> title: My Blog
+
+> subtitle: A blog about tech
+
+> description: This is my personal blog.
+
+> author: Your Name
+
+> language: en
+
+> timezone: America/New_York
+# Advanced Theme Customization
+### Custom Layouts:
+* Create custom layouts by editing or adding files in the `themes/<theme>/layout` directory.
+* Use EJS, Pug, or Swig templating engines to define layouts.
+### Custom CSS and JavaScript:
+* Add custom styles in `themes/<theme>/source/css`.
+* Add custom scripts in `themes/<theme>/source/js`.
+# Using Hexo Plugins
+### SEO Optimization:
+* Install SEO plugins to improve search engine visibility.
+* Example: `hexo-generator-seo-friendly-sitemap` for generating sitemaps.
+### Analytics:
+* Integrate Google Analytics or other analytics tools using plugins.
+* Example: `hexo-analytics` for Google Analytics integration.
+# Managing Content
+### Drafts:
+* Create drafts using `hexo new draft "Draft Title"`.
+* Drafts are stored in the `source/_drafts` directory and can be published later.
+### Categories and Tags:
+* Organize posts using categories and tags.
+* Define categories and tags in the front-matter of posts:
+> title: My Post
+
+> date: 2024-10-01
+
+> categories: [Tech, Programming]
+
+> tags: [Hexo, JavaScript]
+# Deployment Strategies
+### Continuous Deployment:
+* Set up continuous deployment with services like GitHub Actions, Travis CI, or CircleCI.
+* Automate the deployment process to deploy changes automatically when you push to your repository.
+### Custom Domains:
+* Use a custom domain for your Hexo site by configuring DNS settings and updating `_config.yml`.
+# Performance Optimization
+### Image Optimization:
+* Use plugins to optimize images for faster loading times.
+* Example: `hexo-asset-image` for managing images.
+### Minification:
+* Minify CSS, JavaScript, and HTML files to reduce file sizes.
+* Example: `hexo-html-minifier` for HTML minification.
+# Backup and Version Control
+### Git Integration:
+* Use Git for version control to track changes and collaborate with others.
+* Regularly push your Hexo project to a remote repository like GitHub or GitLab.
+### Backup Strategies:
+* Regularly back up your Hexo project files and content.
+* Consider using cloud storage services for additional redundancy.
+
