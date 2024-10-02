@@ -17,6 +17,24 @@
 * Generate static files using `hexo generate`
 * Preview site using `hexo server`
 * This will create a site in your local host
+## GitHub Deployment
+* Create repository on github
+* Install deployment plugin in the terminal with `npm install hexo-deployer-git --save`
+* Edit the `_config.yml` file in the hexo project directory to include repo details
+* [I used vscode by using command `code .` and opening the files in vcsode
+* Go to `_config.yml` file, go to `#Deployment` and input the following code:
+
+> deploy:
+  
+  > type: git
+  
+ >  repo: https://github.com/yourusername/yourrepo.git
+  
+ >  branch: main
+
+
+***
+
 # Project Structure
 ### Directory Overview:
 - `source`: Contains your content (posts, pages).
