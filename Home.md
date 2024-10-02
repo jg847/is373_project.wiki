@@ -8,8 +8,15 @@
 * Verify installations with `node -v` and `git --version`.
 ### Hexo Installation:
 * Install Hexo CLI globally: `npm install -g hexo-cli`.
-* Create a new Hexo project: `hexo init blog`.
+* Create workplace folder `mkdir <folder>`
+* Move to folder `cd <folder>`
+* Create a new Hexo project: `hexo init`.
 * Navigate to the project folder and install dependencies: `npm install`.
+### Create Content
+* Use command `hexo new post "<post name>"` ex: `hexo new post "My First Page"`
+* Generate static files using `hexo generate`
+* Preview site using `hexo server`
+* This will create a site in your local host
 # Project Structure
 ### Directory Overview:
 - `source`: Contains your content (posts, pages).
