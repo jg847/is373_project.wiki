@@ -1,4 +1,9 @@
 #  Introduction to Hexo
+## Some Important Commands
+* [`hexo clean`](https://commandmasters.com/commands/hexo-common/) - deletes the cache file (`db.json`) and the generated static files in the `public/` directory. This is useful when you want to ensure that all generated files are fresh and there are no remnants from previous builds that might cause issues
+* [`hexo generate`](https://hexo.io/docs/commands) - The `hexo generate` command compiles your site’s content, layouts, and other assets to create static files. These files are then placed in the `public/` directory, ready to be served by a web server. Essentially, it transforms your dynamic content into a static website.
+* [`hexo depoy`](https://hexo.io/docs/one-command-deployment) - `The hexo deploy` command is used to deploy your Hexo site to a specified server or hosting service, such as GitHub Pages, GitLab Pages, or other platforms]. This command pushes the generated static files from the `public/` directory to the configured deployment destination.
+* `hexo server` - starts a local server
 ### Overview:
 * Hexo is a fast, simple, and powerful blog framework.
 * It uses Markdown for writing posts and has a rich plugin ecosystem.
