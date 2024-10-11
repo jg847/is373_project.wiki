@@ -1,5 +1,6 @@
 # Initiative
 Develop a Hexo site to create a survival guide to help students learn about Windows Virtualization.
+
 ## Epic 1: Website Access
 ### User Story 1.1: As a student, I want the website to be accessible, so I can view the content
 ### User Story 1.2: As a student, I want the website to load quickly so I can view the content with little wait time.
@@ -12,8 +13,5 @@ Develop a Hexo site to create a survival guide to help students learn about Wind
 
 ## Epic 3: User Interface/Experience
 ### User Story 3.1: As a student, I want the website to be clean and organized, so I can find what I need with ease.
-
-
-## Epic 4: Optimization
-### User Story 4.1:
-### User Story 4.2:
+### User Story 3.2: As a student, I want the tutorial to be clearly separated and easy to follow, so that I can understand instructions clearly and not get lost
+### User Story 3.3: As a student, I want a Frequently Asked Questions section, so that I can quickly find answers to common problems.
