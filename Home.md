@@ -1,6 +1,12 @@
 
 # Initiative 1.0.0
 Develop a Hexo site to create a survival guide to help students learn about Windows Virtualization.
+### Acceptance Criteria
+* Website must load quickly
+* Website must contain Introduction about the content
+* Website must contain tutorials about set up
+* Website must be clean and concise
+* Website must have navigation bar 
 
 # Epic 1.1.0: Website Access
 * The Webpage should quickly load on a browser and display a homepage with navigation
