@@ -26,13 +26,17 @@ Develop a Hexo site to create a survival guide to help students learn about Wind
 
 ***
 
-# 1.2.0 Epic 2: Content Development
+# Epic 1.2.0: Content Development
 * The webpage must provide an introduction on the material as well as tutorials on set up and an FAQ. 
 ### Acceptance Criteria
-* 
+* Content must be displayed in its own separate sections
+* All content must load upon page deployment without issues
+* Content should be written in clear and concise language
+* Content must be organized in logical flow, starting with basic and advancing further
+* No grammatical or spelling errors must be made
 
 ## User Story 1.2.1: Introduction to Virtualization
-* As a student, I want and introduction to windows virtualization, so I can understand the basics and why it would be needed.
+* As a student, I want an introduction to windows virtualization, so I can understand the basics and why it would be needed.
 ### Acceptance Criteria
 * Intro must be beginner friendly and explain virtualization in simple terms
 * Include examples of how virtualization is applied
@@ -46,15 +50,50 @@ Develop a Hexo site to create a survival guide to help students learn about Wind
 * Guide must include instructions on how to set up WSL2 and Ubuntu
 * Add images or snapshots for visual assistance for each step
 * Include any prerequisites, if any
-* Conclude set up guide with an example of a successful Ubuntu virtual machine
+* Conclude set up guide with an example of a successfully running virtual machine
 
-
-### User Story 2.3: As a student, I want tutorials on how to download wsl2, so I can be able to work with Linux.
-### User Story 2.4: As a student, I want examples of virtualization in the real world, so I can understand why it is needed.
+## User Story 1.2.3: Frequently Asked Questions
+* As a student, I want an FAQ section where I can find common questions or issues other students may have, so that I can resolve problems without having to search elsewhere
+### Acceptance Criteria
+* The section must address common issues
+* The section must include common questions people may have
+* Each issue must have a step-by-step troubleshooting guide
+* Visual aids must be included to identify problems
 
 ***
 
-## Epic 3: User Interface/Experience
-### User Story 3.1: As a student, I want the website to be clean and organized, so I can find what I need with ease.
-### User Story 3.2: As a student, I want the tutorial to be clearly separated and easy to follow, so that I can understand instructions clearly and not get lost
-### User Story 3.3: As a student, I want a Frequently Asked Questions section, so that I can quickly find answers to common problems.
+# Epic 1.3.0: User Interface/Experience
+The webpage must be visually appealing to the user, as well as having common site navigation with a search bar
+### Acceptance Criteria
+* Webpage must be fully responsive in three major browsers: Chrome, Safari, Edge
+* Navigation must remain accessible wherever the user scrolls to
+* Color scheme and font must remain consistent throughout
+* Webpage must be visually and aesthetically appealing
+## User Story 1.3.1: Clean Homepage
+* As a student, I want the website to be clean and organized, so I can find what I need with ease.
+### Acceptance Criteria
+* Homepage should feature a simple layout
+* Section titles should be clear 
+* Navigation must be accessible from the header and include all major sections
+* Search bar should be displayed on homepage to allow quick access
+
+## User Story 1.3.2: Webpage Design
+* As a student, I want the webpage to be visually appealing with consistent color and font, so that I can view content in an aesthetically pleasing way
+### Acceptance Criteria
+* Website should use a color palette that is easy on the eyes, but accessible to the colorblind
+* Fonts should stay consistent throughout the site and be easily readable
+* Images should be relevant and enhance understanding
+* Headings should be distinguishable through font size, weight, or even font
+
+## User Story 1.3.3: Navigation Menu
+*  As a student, I want the navigation menu to be easy to access, so that I can quickly navigate to what information I need
+### Acceptance Criteria
+* Navigation bar should be displayed in main header the top of the page (try to make a sticky navbar that stays on top)
+* Navigation menu items must link to key sections for quick access
+
+## User Story 1.3.4: Browser Usage
+* As a student, I want consistent experience across all browsers, so that I can access the webpage with any browser
+### Acceptance Criteria
+* Website should be fully functional on major browsers: Chrome, Safari, Edge
+* All UI components should display and function across all browsers
+* Site should remain the same across all 3 browsers
